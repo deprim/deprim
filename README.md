@@ -57,28 +57,6 @@ I enjoy building reliable backend applications, designing REST APIs, working wit
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=FCC624)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
-## Featured projects
-
-### [Mafia Game Manager](https://github.com/deprim/mafia)
-
-A real-time multiplayer browser game built with a layered Spring Boot backend. Players join rooms using invite codes, receive roles, vote and progress through game phases together.
-
-- REST API, WebSocket/STOMP messaging and guest session tokens.
-- Transactional game logic, role-based voting rules and real-time room events.
-- PostgreSQL persistence, Flyway migrations, OpenAPI documentation and automated tests.
-
-`Java 21` · `Spring Boot` · `Spring Data JPA` · `PostgreSQL` · `WebSocket` · `Flyway`
-
-### [PickerBot](https://github.com/deprim/PickerBot)
-
-A Dota 2 draft analytics and machine learning project that estimates match outcome probabilities from completed drafts.
-
-- Historical data collection, model training and backtesting.
-- Automated data workflows with GitHub Actions.
-- Telegram integration and a serverless backend on Cloudflare Workers and D1.
-
-`Python` · `TypeScript` · `Cloudflare Workers` · `D1` · `GitHub Actions`
-
 ---
 
 <div align="center">
