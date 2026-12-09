@@ -11,8 +11,6 @@ Riga, Latvia &nbsp;·&nbsp; Computer Science @ TSI
 
 </div>
 
----
-
 ## About me
 
 I'm a final-year Computer Science student at the Transport and Telecommunication Institute (TSI), focused on Java backend development.
